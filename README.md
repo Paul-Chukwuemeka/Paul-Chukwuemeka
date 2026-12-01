@@ -14,13 +14,13 @@ demo](https://paul-chukwuemeka.github.io/color-theory/).
 managing and sharing developer links. It uses email and Google authentication,
 avatar uploads with Supabase storage, and Prisma with PostgreSQL.
 
+**[Burrow](https://github.com/Paul-Chukwuemeka/burrow)** is an Android e-book
+reader built with Flutter. It reads EPUB, PDF, TXT, CBZ, and CBR files and stores
+the library in SQLite with Drift. I am building it now.
+
 ## Stack
 
-TypeScript · React · Next.js · Tailwind CSS · Node.js · Prisma · PostgreSQL · Supabase
-
-## Current focus
-
-Building web apps and improving my full-stack skills.
+TypeScript · React · Next.js · Tailwind CSS · Node.js · Prisma · PostgreSQL · Supabase · Dart · Flutter
 
 ## Contact
 

@@ -20,7 +20,7 @@ the library in SQLite with Drift. I am building it now.
 
 ## Stack
 
-TypeScript · React · Next.js · Tailwind CSS · Node.js · Prisma · PostgreSQL · Supabase · Dart · Flutter
+TypeScript · React · React Native · Next.js · Tailwind CSS · Node.js · Prisma · PostgreSQL · Supabase · Dart · Flutter
 
 ## Contact
 

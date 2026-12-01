@@ -1,7 +1,8 @@
 # Paul Chukwuemeka
 
 Frontend and full-stack developer based in Lagos, Nigeria. I build web apps with
-TypeScript, React, and Next.js. I am open to frontend and full-stack roles.
+TypeScript, React, and Next.js, and mobile apps with Flutter and React Native. I
+am open to frontend and full-stack roles.
 
 ## Featured work
 

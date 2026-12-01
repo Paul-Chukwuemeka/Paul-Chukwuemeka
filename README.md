@@ -25,5 +25,5 @@ Building web apps and improving my full-stack skills.
 ## Contact
 
 - Portfolio: <https://maskeddev.vercel.app/>
-- Email: <paulchukwuemeka123@gmail.com>
+- Email: <paulchukwuemeka22@gmail.com>
 - GitHub: <https://github.com/Paul-Chukwuemeka>
